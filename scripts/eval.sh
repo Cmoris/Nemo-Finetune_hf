@@ -1,0 +1,15 @@
+CUDA_VISIBLE_DEVICES=0 python evaluation.py \
+    --model_path output/distillation/checkpoint-final \
+    --base_model nvidia/canary-180m-flash \
+    --lora_enable False \
+    --test_data dataset/testset/LibriSpeech \
+    --batch_size 16 \
+    --num_workers 2 \
+    --language en \
+    --metric wer \
+    --max_new_tokens 255 \
+    --min_audio_len 0.5 \
+    --max_audio_len 30 \
+    --local_files_only False \
+    --remove_pun True \
+    --result_path ./results/distillation_lambda0.5/canary-180m-flash.jsonl

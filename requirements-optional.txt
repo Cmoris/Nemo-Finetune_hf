@@ -1,0 +1,10 @@
+# Legacy metric plugins
+datasets
+evaluate
+# HTTP rollout worker
+fastapi
+uvicorn
+pydantic
+# Optional punctuation and quantized adapters
+modelscope
+bitsandbytes
